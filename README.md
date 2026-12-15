@@ -14,6 +14,7 @@
 <header>
 <h1>ボウマイの部屋</h1>
 </header>
+  <meta name="google-site-verification" content="RLX-eVn3Z_anmOvPrYH1_7oGOtF3KdWy7lFn9K3i0lo" />
 <div class="content">
 <nav>
 <ul>
