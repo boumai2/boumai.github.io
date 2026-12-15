@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="author" content="ボウマイの部屋">
 <meta name="description" content="ボウマイの部屋">
- <meta name="google-site-verification" content="RLX-eVn3Z_anmOvPrYH1_7oGOtF3KdWy7lFn9K3i0lo" />
 <title>ボウマイ</title>
 <link href="stylesheet.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
