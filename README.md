@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-<head>
+<head <meta name="google-site-verification" content="RLX-eVn3Z_anmOvPrYH1_7oGOtF3KdWy7lFn9K3i0lo" />>
 <meta charset="utf-8">
 <meta name="author" content="ボウマイの部屋">
 <meta name="description" content="ボウマイの部屋">
@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
-</head <meta name="google-site-verification" content="RLX-eVn3Z_anmOvPrYH1_7oGOtF3KdWy7lFn9K3i0lo" />>
+</head>
   <body>
 <header>
 <h1>ボウマイの部屋</h1>
