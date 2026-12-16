@@ -1,0 +1,77 @@
+@charset "UTF-8";
+/*
+.col1 {background-color: rgb(255,255,255);}
+.col3 {background-color: rgb(230,229,86);}
+.col2 {color: rgb(173,20,51)}
+.col4 {color: rgb(51,153,0)}
+*/
+
+
+.col1 {background-color: rgb(136, 0, 255);}
+.col3 {background-color: rgb(240,130,30);}
+.col2 {color: rgb(40, 220, 0)}
+.col4 {color: rgb(25,50,120)}
+
+
+/*
+.col1 {background-color: rgb(237,220,188);}
+.col3 {background-color: rgb(238,209,63);}
+.col2 {color: rgb(176,148,30)}
+.col4 {color: rgb(0,0,0)}
+*/
+
+
+
+body{
+  /* 幅を800ピクセルに固定 */
+  width: 1000px;
+  /* 区切りを示すために周囲に線を引く */
+}
+
+header {background-color: rgb(136, 0, 255);width: 1000px;
+height: 100px;
+
+}
+nav{ background-color: rgb(124, 119, 119);width: 300px;
+height: 500px;
+}
+
+
+
+
+
+article {
+  margin: 1%;
+}
+
+aside {
+ 
+  background-color: rgb(0, 255, 255);width: 700px;
+}
+
+
+h1 {width:1000px; text-align:center;}
+
+h2, h3 {
+/* 上側と左側の余白（内側）を変えてみよう */
+  padding-top: 1%;
+  padding-left: 1%;
+/* 下側の境界線 */
+  border-bottom-style: double;
+  border-bottom-width: thick;
+}
+
+
+}
+/* headerタグ内のul をセレクタとしている。*/
+/* <header>...<ul>...</ul> </header> だけに作用する*/
+ul {
+  /* リストの先頭文字を変えてみよう */
+    list-style-type: disc;
+}
+li{
+  /* リストアイテムの周囲の線を表示 */
+  /* border-style: solid; */
+}
+footer{background-color: rgba(216, 166, 0, 0.745);width: 1000px;height: 100px;}
+
