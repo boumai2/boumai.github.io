@@ -21,7 +21,7 @@
 </nav>
 <main>
 <dl>
-<img src="image/a.jpg" controls width="25%" alt="ノートパソコン分解画像">
+<img src="image/a.jpg" width="25%" alt="ノートパソコン分解画像">
 </dl>
 <section>
 <h3><p>・ボウマイの誕生<br></h3></p>
