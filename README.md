@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="author" content="ボウマイの部屋">
 <meta name="description" content="ボウマイの部屋">
-<title>ボウマイ</title>
 <link href="stylesheet.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +23,7 @@
 </nav>
 <main>
 <dl>
-<img src="image/a.jpg" width="25%" alt="ノートパソコン分解画像">
+<img src="a.jpg" width="25%" alt="ノートパソコン分解画像">
 </dl>
 <section>
 <h3><p>・ボウマイの誕生<br></h3></p>
