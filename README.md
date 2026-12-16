@@ -18,7 +18,7 @@
 <ul>
 <li><a href="index.html">ボウマイの概要</a></li>
 <li><a href="sangyou.html">ガジェット</a></li>
-<li><a href="jiman.html">マイクラpvp</a></li>
+<li><a href="マイクラpvp.html">マイクラpvp</a></li>
 </ul>
 </nav>
 <main>
