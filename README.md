@@ -30,11 +30,7 @@
 日本<br>
 <h3><p>・ボウマイの趣味<br></p></h3>
 ガジェットとマイクラpvp<br>
-</section>
-</main>
-</div>
 <footer>
 <p>Copyright 2026 boumai.</p>
 </footer>
-</body>
 
